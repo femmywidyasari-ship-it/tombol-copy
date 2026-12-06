@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { display: flex; justify-content: center; align-items: center; margin: 0; background: transparent; font-family: sans-serif; }
+  button {
+    background-color: #7A1C24; color: white; border: none;
+    padding: 8px 28px; border-radius: 20px; font-size: 14px; cursor: pointer;
+  }
+  button:active { opacity: 0.8; }
+</style>
+</head>
+<body>
+  <button id="btn" onclick="copyText()">Copy</button>
+  <script>
+    function copyText() {
+      navigator.clipboard.writeText("1234567890");
+      document.getElementById("btn").innerText = "Copied!";
+      setTimeout(() => { document.getElementById("btn").innerText = "Copy"; }, 2000);
+    }
+  </script>
+</body>
+</html>
